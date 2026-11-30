@@ -2116,5 +2116,287 @@
     "soal": "A-N-T-R-O-R-S-E",
     "tipe": "Tempat",
     "jawaban": "RESTORAN"
+  },
+  {
+    "index": 353,
+    "soal": "O-N-P-T-E-E-L",
+    "tipe": "Teknologi",
+    "jawaban": "TELEPON"
+  },
+  {
+    "index": 354,
+    "soal": "E-T-T-N-E-I-R-N",
+    "tipe": "Teknologi",
+    "jawaban": "INTERNET"
+  },
+  {
+    "index": 355,
+    "soal": "D-O-Y-A-E-K-B-R",
+    "tipe": "Teknologi",
+    "jawaban": "KEYBOARD"
+  },
+  {
+    "index": 356,
+    "soal": "I-A-L-P-I-K-S-A",
+    "tipe": "Teknologi",
+    "jawaban": "APLIKASI"
+  },
+  {
+    "index": 357,
+    "soal": "A-T-A-B-E-I-R",
+    "tipe": "Teknologi",
+    "jawaban": "BATERAI"
+  },
+  {
+    "index": 358,
+    "soal": "A-S-T-R-K-U-A-H-M-I",
+    "tipe": "Tempat",
+    "jawaban": "RUMAHSAKIT"
+  },
+  {
+    "index": 359,
+    "soal": "N-A-T-S-U-P-A-P-E-R-A-K",
+    "tipe": "Tempat",
+    "jawaban": "PERPUSTAKAAN"
+  },
+  {
+    "index": 360,
+    "soal": "S-A-U-N-S-T-I",
+    "tipe": "Tempat",
+    "jawaban": "STASIUN"
+  },
+  {
+    "index": 361,
+    "soal": "D-M-A-S-J-I",
+    "tipe": "Tempat",
+    "jawaban": "MASJID"
+  },
+  {
+    "index": 362,
+    "soal": "T-A-N-P-I-A",
+    "tipe": "Tempat",
+    "jawaban": "PANTAI"
+  },
+  {
+    "index": 363,
+    "soal": "L-K-U-I-D-A-N",
+    "tipe": "Hewan",
+    "jawaban": "KUDANIL"
+  },
+  {
+    "index": 364,
+    "soal": "U-O-G-N-A-A-N-T-R",
+    "tipe": "Hewan",
+    "jawaban": "ORANGUTAN"
+  },
+  {
+    "index": 365,
+    "soal": "C-I-R-D-W-A-N-A-S-E-H",
+    "tipe": "Hewan",
+    "jawaban": "CENDRAWASIH"
+  },
+  {
+    "index": 366,
+    "soal": "E-N-A-D-N-G-R",
+    "tipe": "Makanan",
+    "jawaban": "RENDANG"
+  },
+  {
+    "index": 367,
+    "soal": "G-U-E-D-G",
+    "tipe": "Makanan",
+    "jawaban": "GUDEG"
+  },
+  {
+    "index": 368,
+    "soal": "S-O-O-T",
+    "tipe": "Makanan",
+    "jawaban": "SOTO"
+  },
+  {
+    "index": 369,
+    "soal": "S-O-A-B-K",
+    "tipe": "Makanan",
+    "jawaban": "BAKSO"
+  },
+  {
+    "index": 370,
+    "soal": "K-A-A-B-T-M-A-R",
+    "tipe": "Makanan",
+    "jawaban": "MARTABAK"
+  },
+  {
+    "index": 371,
+    "soal": "K-K-A-P-O-E-R-T",
+    "tipe": "Makanan",
+    "jawaban": "KETOPRAK"
+  },
+  {
+    "index": 372,
+    "soal": "R-J-K-A-U",
+    "tipe": "Makanan",
+    "jawaban": "RUJAK"
+  },
+  {
+    "index": 373,
+    "soal": "S-I-B-R-A-E",
+    "tipe": "Makanan",
+    "jawaban": "SERABI"
+  },
+  {
+    "index": 374,
+    "soal": "N-I-P-E-A-T",
+    "tipe": "Profesi",
+    "jawaban": "PETANI"
+  },
+  {
+    "index": 375,
+    "soal": "S-I-A-T-E-K-R",
+    "tipe": "Profesi",
+    "jawaban": "ARSITEK"
+  },
+  {
+    "index": 376,
+    "soal": "B-L-O-A-E-S-A-K-P",
+    "tipe": "Olahraga",
+    "jawaban": "SEPAKBOLA"
+  },
+  {
+    "index": 377,
+    "soal": "A-K-B-S-T-E",
+    "tipe": "Olahraga",
+    "jawaban": "BASKET"
+  },
+  {
+    "index": 378,
+    "soal": "R-N-E-G-N-A",
+    "tipe": "Olahraga",
+    "jawaban": "RENANG"
+  },
+  {
+    "index": 379,
+    "soal": "O-D-I-B-N-N-M-A-T",
+    "tipe": "Olahraga",
+    "jawaban": "BADMINTON"
+  },
+  {
+    "index": 380,
+    "soal": "L-V-I-O",
+    "tipe": "Olahraga",
+    "jawaban": "VOLI"
+  },
+  {
+    "index": 381,
+    "soal": "I-U-J-N-T",
+    "tipe": "Olahraga",
+    "jawaban": "TINJU"
+  },
+  {
+    "index": 382,
+    "soal": "A-A-N-A-H-N-P",
+    "tipe": "Olahraga",
+    "jawaban": "PANAHAN"
+  },
+  {
+    "index": 383,
+    "soal": "K-T-E-I-A-T-L",
+    "tipe": "Olahraga",
+    "jawaban": "ATLETIK"
+  },
+  {
+    "index": 384,
+    "soal": "J-A-A-R-K-T-A",
+    "tipe": "Kota",
+    "jawaban": "JAKARTA"
+  },
+  {
+    "index": 385,
+    "soal": "U-N-A-G-N-B-D",
+    "tipe": "Kota",
+    "jawaban": "BANDUNG"
+  },
+  {
+    "index": 386,
+    "soal": "A-B-Y-A-U-S-R-A",
+    "tipe": "Kota",
+    "jawaban": "SURABAYA"
+  },
+  {
+    "index": 387,
+    "soal": "K-R-A-M-A-S-A-S",
+    "tipe": "Kota",
+    "jawaban": "MAKASSAR"
+  },
+  {
+    "index": 388,
+    "soal": "A-N-D-M-E",
+    "tipe": "Kota",
+    "jawaban": "MEDAN"
+  },
+  {
+    "index": 389,
+    "soal": "A-G-S-N-R-M-A-E",
+    "tipe": "Kota",
+    "jawaban": "SEMARANG"
+  },
+  {
+    "index": 390,
+    "soal": "L-G-P-A-M-A-N-B-E",
+    "tipe": "Kota",
+    "jawaban": "PALEMBANG"
+  },
+  {
+    "index": 391,
+    "soal": "A-D-S-N-R-A-E-P",
+    "tipe": "Kota",
+    "jawaban": "DENPASAR"
+  },
+  {
+    "index": 392,
+    "soal": "A-E-A-T-K-A-T-I-M-M",
+    "tipe": "Pelajaran",
+    "jawaban": "MATEMATIKA"
+  },
+  {
+    "index": 393,
+    "soal": "I-O-L-G-I-B-O",
+    "tipe": "Pelajaran",
+    "jawaban": "BIOLOGI"
+  },
+  {
+    "index": 394,
+    "soal": "K-F-I-A-S-I",
+    "tipe": "Pelajaran",
+    "jawaban": "FISIKA"
+  },
+  {
+    "index": 395,
+    "soal": "I-K-A-M-I",
+    "tipe": "Pelajaran",
+    "jawaban": "KIMIA"
+  },
+  {
+    "index": 396,
+    "soal": "O-R-G-F-I-A-G-E",
+    "tipe": "Pelajaran",
+    "jawaban": "GEOGRAFI"
+  },
+  {
+    "index": 397,
+    "soal": "A-E-R-S-J-A-H",
+    "tipe": "Pelajaran",
+    "jawaban": "SEJARAH"
+  },
+  {
+    "index": 398,
+    "soal": "M-O-O-K-E-I-N",
+    "tipe": "Pelajaran",
+    "jawaban": "EKONOMI"
+  },
+  {
+    "index": 399,
+    "soal": "I-O-G-L-O-I-O-S-S",
+    "tipe": "Pelajaran",
+    "jawaban": "SOSIOLOGI"
   }
 ]

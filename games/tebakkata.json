@@ -1508,5 +1508,510 @@
     "index": 301,
     "soal": "Buah, Kulit, Duri",
     "jawaban": "DURIAN"
+  },
+  {
+    "index": 302,
+    "soal": "Benda, Hujan, Basah, Lipat",
+    "jawaban": "PAYUNG"
+  },
+  {
+    "index": 303,
+    "soal": "Benda, Dinding, Angka, Berdetak",
+    "jawaban": "JAM DINDING"
+  },
+  {
+    "index": 304,
+    "soal": "Makanan, Kuah, Gulung, Telur, Bungkus",
+    "jawaban": "MIE"
+  },
+  {
+    "index": 305,
+    "soal": "Makanan, Kuah, Kuning, Ayam, Koya",
+    "jawaban": "SOTO"
+  },
+  {
+    "index": 306,
+    "soal": "Makanan, Bulat, Kuah, Pentol, Gerobak",
+    "jawaban": "BAKSO"
+  },
+  {
+    "index": 307,
+    "soal": "Makanan, Sarapan, Nasi, Telur, Kecap",
+    "jawaban": "NASI GORENG"
+  },
+  {
+    "index": 308,
+    "soal": "Minuman, Hitam, Pahit, Ngantuk, Cangkir",
+    "jawaban": "KOPI"
+  },
+  {
+    "index": 309,
+    "soal": "Makanan, Tawar, Panggang, Selai, Sarapan",
+    "jawaban": "ROTI"
+  },
+  {
+    "index": 310,
+    "soal": "Makanan, Susu, Kuning, Parut, Burger",
+    "jawaban": "KEJU"
+  },
+  {
+    "index": 311,
+    "soal": "Makanan, Manis, Cokelat, Batangan, Valentine",
+    "jawaban": "COKELAT"
+  },
+  {
+    "index": 312,
+    "soal": "Makanan, Dingin, Cone, Manis, Leleh",
+    "jawaban": "ES KRIM"
+  },
+  {
+    "index": 313,
+    "soal": "Makanan, Malam, Telur, Gurih, Kaki Lima",
+    "jawaban": "MARTABAK"
+  },
+  {
+    "index": 314,
+    "soal": "Makanan, Renyah, Gorengan, Pecel, Bakso",
+    "jawaban": "KERUPUK"
+  },
+  {
+    "index": 315,
+    "soal": "Makanan, Pedas, Cabai, Ulek, Cobek",
+    "jawaban": "SAMBAL"
+  },
+  {
+    "index": 316,
+    "soal": "Makanan, Putih, Kedelai, Goreng",
+    "jawaban": "TAHU"
+  },
+  {
+    "index": 317,
+    "soal": "Makanan, Kedelai, Fermentasi, Goreng, Mendoan",
+    "jawaban": "TEMPE"
+  },
+  {
+    "index": 318,
+    "soal": "Pekerjaan, Sawah, Cangkul, Panen",
+    "jawaban": "PETANI"
+  },
+  {
+    "index": 319,
+    "soal": "Pekerjaan, Seragam, Pistol, Tilang, Penjara",
+    "jawaban": "POLISI"
+  },
+  {
+    "index": 320,
+    "soal": "Pekerjaan, Bangunan, Semen, Batu Bata",
+    "jawaban": "TUKANG"
+  },
+  {
+    "index": 321,
+    "soal": "Pekerjaan, Bus, Truk, Setir, Jalanan",
+    "jawaban": "SOPIR"
+  },
+  {
+    "index": 322,
+    "soal": "Pekerjaan, Dapur, Masak, Topi Putih",
+    "jawaban": "KOKI"
+  },
+  {
+    "index": 323,
+    "soal": "Pekerjaan, Jarum, Kain, Mesin Jahit",
+    "jawaban": "PENJAHIT"
+  },
+  {
+    "index": 324,
+    "soal": "Makanan, Tusuk, Bakar, Bumbu Kacang",
+    "jawaban": "SATE"
+  },
+  {
+    "index": 325,
+    "soal": "Hewan, Sungai, Gigi, Air Mata, Rawa",
+    "jawaban": "BUAYA"
+  },
+  {
+    "index": 326,
+    "soal": "Hewan, Melata, Bisa, Patuk, Sisik",
+    "jawaban": "ULAR"
+  },
+  {
+    "index": 327,
+    "soal": "Hewan, Belalai, Besar, Gading, Kebun Binatang",
+    "jawaban": "GAJAH"
+  },
+  {
+    "index": 328,
+    "soal": "Hewan, Loreng, Hutan, Buas, Kucing Besar",
+    "jawaban": "HARIMAU"
+  },
+  {
+    "index": 329,
+    "soal": "Hewan, Pisang, Pohon, Ekor, Ikut-ikutan",
+    "jawaban": "MONYET"
+  },
+  {
+    "index": 330,
+    "soal": "Hewan, Air, Kuack, Paruh",
+    "jawaban": "BEBEK"
+  },
+  {
+    "index": 331,
+    "soal": "Hewan, Kokok, Pagi, Telur, Sayap",
+    "jawaban": "AYAM"
+  },
+  {
+    "index": 332,
+    "soal": "Hewan, Susu, Tanduk, Kurban, Padang Rumput",
+    "jawaban": "SAPI"
+  },
+  {
+    "index": 333,
+    "soal": "Hewan, Kutub, Es, Hitam Putih, Renang",
+    "jawaban": "PENGUIN"
+  },
+  {
+    "index": 334,
+    "soal": "Hewan, Laut, Paling Besar, Menyembur, Ikan",
+    "jawaban": "PAUS"
+  },
+  {
+    "index": 335,
+    "soal": "Hewan, Laut, Sirip, Gigi, Film Jaws",
+    "jawaban": "HIU"
+  },
+  {
+    "index": 336,
+    "soal": "Hewan, Laut, Tentakel, Tinta, Kaki Delapan",
+    "jawaban": "GURITA"
+  },
+  {
+    "index": 337,
+    "soal": "Hewan, Cangkang, Lambat, Panjang Umur",
+    "jawaban": "KURA KURA"
+  },
+  {
+    "index": 338,
+    "soal": "Hewan, Malam, Mata Besar, Putar Kepala, Harry Potter",
+    "jawaban": "BURUNG HANTU"
+  },
+  {
+    "index": 339,
+    "soal": "Burung, Pemburu, Cakar, Mata Tajam, Tinggi",
+    "jawaban": "ELANG"
+  },
+  {
+    "index": 340,
+    "soal": "Kendaraan, Luar Angkasa, Api, Meluncur",
+    "jawaban": "ROKET"
+  },
+  {
+    "index": 341,
+    "soal": "Benda, Orbit, Angkasa, Sinyal, Buatan",
+    "jawaban": "SATELIT"
+  },
+  {
+    "index": 342,
+    "soal": "Kendaraan, Laut, Pelabuhan, Nahkoda, Berlayar",
+    "jawaban": "KAPAL"
+  },
+  {
+    "index": 343,
+    "soal": "Kendaraan, Bawah Laut, Periskop, Militer",
+    "jawaban": "KAPAL SELAM"
+  },
+  {
+    "index": 344,
+    "soal": "Kendaraan, Baling-baling, Atap, Mendarat",
+    "jawaban": "HELIKOPTER"
+  },
+  {
+    "index": 345,
+    "soal": "Kendaraan, Besar, Penumpang, Terminal, Tol",
+    "jawaban": "BUS"
+  },
+  {
+    "index": 346,
+    "soal": "Kendaraan, Muatan, Bak, Besar, Pasir",
+    "jawaban": "TRUK"
+  },
+  {
+    "index": 347,
+    "soal": "Kendaraan, Sawah, Bajak, Roda Besar",
+    "jawaban": "TRAKTOR"
+  },
+  {
+    "index": 348,
+    "soal": "Benda, Pakaian, Kotor, Putar, Deterjen",
+    "jawaban": "MESIN CUCI"
+  },
+  {
+    "index": 349,
+    "soal": "Benda, Angin, Baling-baling, Listrik, Gerah",
+    "jawaban": "KIPAS ANGIN"
+  },
+  {
+    "index": 350,
+    "soal": "Benda, Galon, Air, Panas, Dingin",
+    "jawaban": "DISPENSER"
+  },
+  {
+    "index": 351,
+    "soal": "Benda, Dapur, Nasi, Tanak, Listrik",
+    "jawaban": "RICE COOKER"
+  },
+  {
+    "index": 352,
+    "soal": "Benda, Dapur, Jus, Pisau, Listrik",
+    "jawaban": "BLENDER"
+  },
+  {
+    "index": 353,
+    "soal": "Benda, Dapur, Masak, Tutup, Rebus",
+    "jawaban": "PANCI"
+  },
+  {
+    "index": 354,
+    "soal": "Benda, Dapur, Goreng, Gagang, Bulat",
+    "jawaban": "WAJAN"
+  },
+  {
+    "index": 355,
+    "soal": "Benda, Makan, Nasi, Cekung, Aduk",
+    "jawaban": "SENDOK"
+  },
+  {
+    "index": 356,
+    "soal": "Benda, Kasur, Empuk, Kepala, Sarung",
+    "jawaban": "BANTAL"
+  },
+  {
+    "index": 357,
+    "soal": "Benda, Tidur, Dingin, Hangat, Kain",
+    "jawaban": "SELIMUT"
+  },
+  {
+    "index": 358,
+    "soal": "Benda, Wajah, Pantul, Kaca, Berdandan",
+    "jawaban": "CERMIN"
+  },
+  {
+    "index": 359,
+    "soal": "Benda, Mandi, Mulut, Busa, Pagi",
+    "jawaban": "SIKAT GIGI"
+  },
+  {
+    "index": 360,
+    "soal": "Benda, Rambut, Mandi, Wangi, Busa",
+    "jawaban": "SHAMPO"
+  },
+  {
+    "index": 361,
+    "soal": "Benda, Wangi, Semprot, Botol, Badan",
+    "jawaban": "PARFUM"
+  },
+  {
+    "index": 362,
+    "soal": "Bencana, Tanah, Getar, Retak, Bangunan",
+    "jawaban": "GEMPA BUMI"
+  },
+  {
+    "index": 363,
+    "soal": "Bencana, Air, Hujan, Meluap, Rumah",
+    "jawaban": "BANJIR"
+  },
+  {
+    "index": 364,
+    "soal": "Bencana, Laut, Ombak Besar, Gempa, Aceh",
+    "jawaban": "TSUNAMI"
+  },
+  {
+    "index": 365,
+    "soal": "Gunung, Lava, Letusan, Abu, Kawah",
+    "jawaban": "GUNUNG BERAPI"
+  },
+  {
+    "index": 366,
+    "soal": "Cuaca, Kilat, Guntur, Hujan, Menyambar",
+    "jawaban": "PETIR"
+  },
+  {
+    "index": 367,
+    "soal": "Cuaca, Putih, Dingin, Kutub, Turun",
+    "jawaban": "SALJU"
+  },
+  {
+    "index": 368,
+    "soal": "Tempat, Laut, Dikelilingi, Daratan, Kecil",
+    "jawaban": "PULAU"
+  },
+  {
+    "index": 369,
+    "soal": "Tempat, Air, Tenang, Memancing, Tawar",
+    "jawaban": "DANAU"
+  },
+  {
+    "index": 370,
+    "soal": "Tempat, Air, Jatuh, Tebing, Wisata",
+    "jawaban": "AIR TERJUN"
+  },
+  {
+    "index": 371,
+    "soal": "Tempat, Gelap, Kelelawar, Stalaktit, Batu",
+    "jawaban": "GOA"
+  },
+  {
+    "index": 372,
+    "soal": "Tempat, Ibadah, Kubah, Azan, Menara",
+    "jawaban": "MASJID"
+  },
+  {
+    "index": 373,
+    "soal": "Kota, Ibu Kota, Monas, Macet, Banjir",
+    "jawaban": "JAKARTA"
+  },
+  {
+    "index": 374,
+    "soal": "Pulau, Wisata, Pura, Turis, Dewata",
+    "jawaban": "BALI"
+  },
+  {
+    "index": 375,
+    "soal": "Negara, Tetangga, Petronas, Kuala Lumpur",
+    "jawaban": "MALAYSIA"
+  },
+  {
+    "index": 376,
+    "soal": "Negara, Patung Liberty, Dolar, Hollywood",
+    "jawaban": "AMERIKA"
+  },
+  {
+    "index": 377,
+    "soal": "Negara, Kangguru, Koala, Sydney, Benua",
+    "jawaban": "AUSTRALIA"
+  },
+  {
+    "index": 378,
+    "soal": "Negara, Drama, K-Pop, Kimchi, Seoul",
+    "jawaban": "KOREA"
+  },
+  {
+    "index": 379,
+    "soal": "Negara, Piramida, Sungai Nil, Sphinx, Firaun",
+    "jawaban": "MESIR"
+  },
+  {
+    "index": 380,
+    "soal": "Negara, Samba, Kopi, Pele, Amazon",
+    "jawaban": "BRAZIL"
+  },
+  {
+    "index": 381,
+    "soal": "Pemain Bola, Argentina, Piala Dunia, Nomor 10, Barcelona",
+    "jawaban": "MESSI"
+  },
+  {
+    "index": 382,
+    "soal": "Game, Kotak, Blok, Kreatif, Creeper",
+    "jawaban": "MINECRAFT"
+  },
+  {
+    "index": 383,
+    "soal": "Game, Battle Royale, Garena, Pulau, Booyah",
+    "jawaban": "FREE FIRE"
+  },
+  {
+    "index": 384,
+    "soal": "Aplikasi, Video, Joget, Fyp, Live",
+    "jawaban": "TIKTOK"
+  },
+  {
+    "index": 385,
+    "soal": "Aplikasi, Chat, Hijau, Centang, Status",
+    "jawaban": "WHATSAPP"
+  },
+  {
+    "index": 386,
+    "soal": "Aplikasi, Video, Streaming, Merah, Subscribe",
+    "jawaban": "YOUTUBE"
+  },
+  {
+    "index": 387,
+    "soal": "Benda, Layar, Sentuh, Telepon, Kamera",
+    "jawaban": "HANDPHONE"
+  },
+  {
+    "index": 388,
+    "soal": "Benda, Kabel, Colok, Baterai, Isi Daya",
+    "jawaban": "CHARGER"
+  },
+  {
+    "index": 389,
+    "soal": "Jaringan, Internet, Sinyal, Router, Tanpa Kabel",
+    "jawaban": "WIFI"
+  },
+  {
+    "index": 390,
+    "soal": "Rahasia, Akun, Login, Kata Sandi, Jangan Kasih Tahu",
+    "jawaban": "PASSWORD"
+  },
+  {
+    "index": 391,
+    "soal": "Mesin Pencari, Cari, Browser, Mbah",
+    "jawaban": "GOOGLE"
+  },
+  {
+    "index": 392,
+    "soal": "Kartun, Kuning, Spons, Bikini Bottom, Patrick",
+    "jawaban": "SPONGEBOB"
+  },
+  {
+    "index": 393,
+    "soal": "Anime, Ninja, Ramen, Konoha, Hokage",
+    "jawaban": "NARUTO"
+  },
+  {
+    "index": 394,
+    "soal": "Kartun, Kembar, Botak, Malaysia, Kampung Durian Runtuh",
+    "jawaban": "UPIN IPIN"
+  },
+  {
+    "index": 395,
+    "soal": "Pahlawan, Jubah, Terbang, Kryptonite, Krypton",
+    "jawaban": "SUPERMAN"
+  },
+  {
+    "index": 396,
+    "soal": "Pahlawan, Gotham, Kelelawar, Joker, Topeng",
+    "jawaban": "BATMAN"
+  },
+  {
+    "index": 397,
+    "soal": "Olahraga, Gawang, Offside, Piala Dunia, Stadion",
+    "jawaban": "SEPAK BOLA"
+  },
+  {
+    "index": 398,
+    "soal": "Olahraga, Ring, Dribble, Dunk, NBA",
+    "jawaban": "BASKET"
+  },
+  {
+    "index": 399,
+    "soal": "Olahraga, Net, Smash, Bola, Tim",
+    "jawaban": "VOLI"
+  },
+  {
+    "index": 400,
+    "soal": "Olahraga, Kolam, Gaya Bebas, Air, Kacamata",
+    "jawaban": "RENANG"
+  },
+  {
+    "index": 401,
+    "soal": "Olahraga, Raket, Lapangan, Wimbledon, Skor Love",
+    "jawaban": "TENIS"
+  },
+  {
+    "index": 402,
+    "soal": "Olahraga, Hole, Tongkat, Rumput, Bola Kecil",
+    "jawaban": "GOLF"
   }
 ]

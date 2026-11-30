@@ -1338,5 +1338,335 @@
     "index": 267,
     "soal": "Aku lima bersaudara yang memiliki Ibu tapi tak berbapak.",
     "jawaban": "Jari"
+  },
+  {
+    "index": 268,
+    "soal": "Aku dipakai di mata. Aku membantu orang yang penglihatannya kurang jelas. Aku punya dua lensa dan dua gagang.",
+    "jawaban": "Kacamata"
+  },
+  {
+    "index": 269,
+    "soal": "Aku dipakai di kaki. Aku tidak punya tali. Aku sering dipakai ke kamar mandi dan masjid.",
+    "jawaban": "Sandal"
+  },
+  {
+    "index": 270,
+    "soal": "Aku dipakai saat cuaca dingin. Aku punya resleting. Aku menutupi badan bagian atas.",
+    "jawaban": "Jaket"
+  },
+  {
+    "index": 271,
+    "soal": "Aku dipakai ke kantor dan sekolah. Aku punya kancing dan lengan. Aku biasanya berwarna putih.",
+    "jawaban": "Kemeja"
+  },
+  {
+    "index": 272,
+    "soal": "Aku terbuat dari kayu dan besi. Aku dipakai untuk memukul paku. Kepalaku keras.",
+    "jawaban": "Palu"
+  },
+  {
+    "index": 273,
+    "soal": "Aku sering ada di kotak perkakas. Kepalaku bisa berbentuk plus atau minus. Aku dipakai untuk memutar sekrup.",
+    "jawaban": "Obeng"
+  },
+  {
+    "index": 274,
+    "soal": "Aku dipasang di pintu atau pagar. Aku butuh kunci untuk dibuka. Aku dipakai supaya barang tidak dicuri.",
+    "jawaban": "Gembok"
+  },
+  {
+    "index": 275,
+    "soal": "Aku dipakai di kepala saat naik motor. Aku keras di luar dan empuk di dalam. Aku melindungi dari benturan.",
+    "jawaban": "Helm"
+  },
+  {
+    "index": 276,
+    "soal": "Aku punya dua roda. Aku harus diisi bensin. Suaraku bising, tapi aku sangat membantu orang ke mana-mana.",
+    "jawaban": "Motor"
+  },
+  {
+    "index": 277,
+    "soal": "Aku punya empat roda dan setir. Aku bisa membawa banyak orang. Aku butuh bensin untuk jalan.",
+    "jawaban": "Mobil"
+  },
+  {
+    "index": 278,
+    "soal": "Aku hewan yang suka berkubang di lumpur. Aku punya tanduk panjang. Petani sering memakaiku untuk membajak sawah.",
+    "jawaban": "Kerbau"
+  },
+  {
+    "index": 279,
+    "soal": "Aku hewan buas. Aku dijuluki raja hutan. Lelaki dari keluargaku punya bulu lebat di leher.",
+    "jawaban": "Singa"
+  },
+  {
+    "index": 280,
+    "soal": "Aku hewan yang bisa melompat jauh. Aku hidup di air dan di darat. Suaraku keras saat hujan turun.",
+    "jawaban": "Kodok"
+  },
+  {
+    "index": 281,
+    "soal": "Aku hewan yang suka merayap di dinding. Aku memakan nyamuk. Kalau ekorku putus, aku bisa tumbuh lagi.",
+    "jawaban": "Cicak"
+  },
+  {
+    "index": 282,
+    "soal": "Aku hewan kecil yang suka menggigit. Aku keluar waktu malam. Suaraku mengganggu di dekat telinga.",
+    "jawaban": "Nyamuk"
+  },
+  {
+    "index": 283,
+    "soal": "Aku hewan yang suka muncul di dapur. Aku sering terbang dan bikin orang teriak. Badanku cokelat dan keras.",
+    "jawaban": "Kecoa"
+  },
+  {
+    "index": 284,
+    "soal": "Aku hewan pengerat. Aku suka mencuri keju. Kucing selalu mengejarku.",
+    "jawaban": "Tikus"
+  },
+  {
+    "index": 285,
+    "soal": "Aku hewan yang bisa terbang. Aku punya paruh dan sayap. Aku sering bernyanyi di pagi hari.",
+    "jawaban": "Burung"
+  },
+  {
+    "index": 286,
+    "soal": "Aku hewan laut yang pintar. Aku suka melompat di ombak. Orang sering melihatku di pertunjukan.",
+    "jawaban": "Lumba lumba"
+  },
+  {
+    "index": 287,
+    "soal": "Aku hewan yang membawa rumah di punggungku. Jalanku sangat lambat. Umurku bisa sangat panjang.",
+    "jawaban": "Kura kura"
+  },
+  {
+    "index": 288,
+    "soal": "Aku minuman berwarna hitam. Rasaku pahit. Banyak orang meminumku supaya tidak mengantuk.",
+    "jawaban": "Kopi"
+  },
+  {
+    "index": 289,
+    "soal": "Aku minuman berwarna cokelat kekuningan. Aku bisa disajikan panas atau dingin. Aku dibuat dari daun yang diseduh.",
+    "jawaban": "Teh"
+  },
+  {
+    "index": 290,
+    "soal": "Aku makanan dari kedelai. Warnaku putih. Bentukku kotak dan lembut. Aku sering digoreng.",
+    "jawaban": "Tahu"
+  },
+  {
+    "index": 291,
+    "soal": "Aku makanan bundar dan berkuah. Aku dibuat dari daging giling. Penjualku sering lewat sambil memukul mangkuk.",
+    "jawaban": "Bakso"
+  },
+  {
+    "index": 292,
+    "soal": "Aku makanan khas Padang. Aku dimasak lama dengan santan. Rasaku pedas dan dagingku empuk.",
+    "jawaban": "Rendang"
+  },
+  {
+    "index": 293,
+    "soal": "Aku bumbu dapur. Rasaku pedas. Warnaku bisa merah atau hijau. Orang yang makan aku bisa kepedasan.",
+    "jawaban": "Cabai"
+  },
+  {
+    "index": 294,
+    "soal": "Aku bumbu dapur. Aku berlapis-lapis. Orang yang mengupasku bisa menangis.",
+    "jawaban": "Bawang"
+  },
+  {
+    "index": 295,
+    "soal": "Aku buah yang berwarna merah atau hijau. Aku bentuknya bulat. Katanya kalau makan aku tiap hari, dokter akan menjauh.",
+    "jawaban": "Apel"
+  },
+  {
+    "index": 296,
+    "soal": "Aku buah yang punya mahkota di atas kepalaku. Kulitku penuh mata. Rasaku asam manis.",
+    "jawaban": "Nanas"
+  },
+  {
+    "index": 297,
+    "soal": "Aku buah yang rasanya manis. Kulitku hijau atau kuning. Di dalamku ada biji besar. Aku sering dijadikan rujak.",
+    "jawaban": "Mangga"
+  },
+  {
+    "index": 298,
+    "soal": "Aku bahan yang tipis dan bening. Aku mudah pecah. Aku dipasang di jendela supaya cahaya bisa masuk.",
+    "jawaban": "Kaca"
+  },
+  {
+    "index": 299,
+    "soal": "Aku benda yang bisa menarik besi. Aku punya dua kutub. Anak-anak sering main denganku.",
+    "jawaban": "Magnet"
+  },
+  {
+    "index": 300,
+    "soal": "Aku benda kecil berbentuk tabung. Aku dipasang di remot dan jam dinding. Kalau aku habis, benda itu mati.",
+    "jawaban": "Baterai"
+  },
+  {
+    "index": 301,
+    "soal": "Aku alat tulis. Aku punya tinta. Aku dipegang saat menulis dan kadang aku macet.",
+    "jawaban": "Pulpen"
+  },
+  {
+    "index": 302,
+    "soal": "Aku sering ada di kotak pensil. Aku dipakai untuk menghapus tulisan yang salah. Badanku makin kecil kalau sering dipakai.",
+    "jawaban": "Penghapus"
+  },
+  {
+    "index": 303,
+    "soal": "Aku alat bantu anak sekolah. Badanku lurus dan ada angkanya. Aku dipakai untuk membuat garis.",
+    "jawaban": "Penggaris"
+  },
+  {
+    "index": 304,
+    "soal": "Aku ada di kelas. Aku berwarna putih atau hitam. Guru sering menulis di badanku.",
+    "jawaban": "Papan tulis"
+  },
+  {
+    "index": 305,
+    "soal": "Aku buku tebal. Isiku kata dan artinya. Aku dipakai untuk mencari arti kata.",
+    "jawaban": "Kamus"
+  },
+  {
+    "index": 306,
+    "soal": "Aku lembaran besar yang menggambarkan wilayah. Aku membantu orang supaya tidak tersesat. Ada nama kota dan jalan di badanku.",
+    "jawaban": "Peta"
+  },
+  {
+    "index": 307,
+    "soal": "Aku alat yang menunjukkan arah utara. Jarumku selalu bergerak. Pendaki gunung sering membawaku.",
+    "jawaban": "Kompas"
+  },
+  {
+    "index": 308,
+    "soal": "Aku berbentuk seperti bola dunia. Aku biasanya ada di meja guru. Aku bisa diputar-putar.",
+    "jawaban": "Globe"
+  },
+  {
+    "index": 309,
+    "soal": "Aku alat musik tiup dari bambu. Bentukku panjang dan berlubang. Suaraku lembut dan merdu.",
+    "jawaban": "Seruling"
+  },
+  {
+    "index": 310,
+    "soal": "Aku kain bermotif khas Indonesia. Aku dibuat dengan lilin dan canting. Aku sudah diakui dunia.",
+    "jawaban": "Batik"
+  },
+  {
+    "index": 311,
+    "soal": "Aku senjata tradisional dari Jawa. Bentukku bergelombang dan tajam. Aku sering dianggap pusaka.",
+    "jawaban": "Keris"
+  },
+  {
+    "index": 312,
+    "soal": "Aku pertunjukan bayangan. Tokohku terbuat dari kulit. Dalang yang menggerakkanku.",
+    "jawaban": "Wayang"
+  },
+  {
+    "index": 313,
+    "soal": "Aku sungai terpanjang di Mesir. Peradaban kuno lahir di sekitarku. Namaku sama dengan warna biru.",
+    "jawaban": "Nil"
+  },
+  {
+    "index": 314,
+    "soal": "Aku tempat yang banyak buku. Orang yang masuk tidak boleh berisik. Aku meminjamkan buku dengan gratis.",
+    "jawaban": "Perpustakaan"
+  },
+  {
+    "index": 315,
+    "soal": "Aku tempat orang sakit dirawat. Di dalamku ada banyak dokter dan suster. Baunya khas obat.",
+    "jawaban": "Rumah sakit"
+  },
+  {
+    "index": 316,
+    "soal": "Aku tempat orang berbelanja. Aku besar dan ber-AC. Di dalamku ada banyak toko.",
+    "jawaban": "Mall"
+  },
+  {
+    "index": 317,
+    "soal": "Aku kendaraan umum yang besar. Aku berhenti di halte. Kondektur menagih ongkos di dalamku.",
+    "jawaban": "Bus"
+  },
+  {
+    "index": 318,
+    "soal": "Aku gedung tempat orang menonton film. Lampuku dimatikan saat film mulai. Orang sering membawa popcorn masuk.",
+    "jawaban": "Bioskop"
+  },
+  {
+    "index": 319,
+    "soal": "Aku orang yang mengajar di sekolah. Aku sering disebut pahlawan tanpa tanda jasa. Murid-murid memanggilku bapak atau ibu.",
+    "jawaban": "Guru"
+  },
+  {
+    "index": 320,
+    "soal": "Aku orang yang memasak di restoran. Aku memakai topi putih tinggi. Aku bekerja di dapur.",
+    "jawaban": "Koki"
+  },
+  {
+    "index": 321,
+    "soal": "Aku orang yang mengendarai pesawat. Aku duduk di kokpit. Aku bertanggung jawab atas penumpang.",
+    "jawaban": "Pilot"
+  },
+  {
+    "index": 322,
+    "soal": "Aku orang yang menjaga gawang. Aku boleh memegang bola dengan tangan. Aku memakai sarung tangan.",
+    "jawaban": "Kiper"
+  },
+  {
+    "index": 323,
+    "soal": "Aku orang yang menjaga keamanan di gerbang. Aku sering memakai seragam putih atau biru. Aku bekerja siang dan malam.",
+    "jawaban": "Satpam"
+  },
+  {
+    "index": 324,
+    "soal": "Aku olahraga yang dimainkan di air. Aku butuh kacamata renang. Ada gaya bebas dan gaya dada di dalamku.",
+    "jawaban": "Renang"
+  },
+  {
+    "index": 325,
+    "soal": "Aku olahraga yang memakai raket dan bola kecil. Aku dimainkan di lapangan yang ada nama Wimbledon. Skor nolku disebut love.",
+    "jawaban": "Tenis"
+  },
+  {
+    "index": 326,
+    "soal": "Aku benda yang dipakai di pergelangan tangan. Aku menunjukkan waktu. Kalau baterai habis aku berhenti.",
+    "jawaban": "Jam tangan"
+  },
+  {
+    "index": 327,
+    "soal": "Aku alat untuk mengukur berat. Aku ada di toko dan pasar. Kalau kamu naik di atasku, angkanya muncul.",
+    "jawaban": "Timbangan"
+  },
+  {
+    "index": 328,
+    "soal": "Aku alat transportasi di rel. Aku panjang dan bergerbong. Suara klaksonku kencang.",
+    "jawaban": "Kereta"
+  },
+  {
+    "index": 329,
+    "soal": "Aku makanan bulat dari tepung. Aku dipanggang dan diberi keju. Asalku dari Italia.",
+    "jawaban": "Pizza"
+  },
+  {
+    "index": 330,
+    "soal": "Aku makanan manis yang dingin. Aku meleleh kalau kena panas. Anak-anak suka aku pakai cone.",
+    "jawaban": "Es krim"
+  },
+  {
+    "index": 331,
+    "soal": "Aku makanan dari kentang yang digoreng. Bentukku panjang dan kecil. Aku sering dimakan dengan saus.",
+    "jawaban": "Kentang goreng"
+  },
+  {
+    "index": 332,
+    "soal": "Aku penyakit yang membuat hidung berair. Aku sering datang saat musim hujan. Tisu adalah temanku.",
+    "jawaban": "Pilek"
+  },
+  {
+    "index": 333,
+    "soal": "Aku tempat tidur di atas pohon atau di antara dua tiang. Aku bergoyang saat ditiduri. Aku sering ada di tempat liburan.",
+    "jawaban": "Hammock"
   }
 ]

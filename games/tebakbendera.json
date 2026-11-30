@@ -1,0 +1,1184 @@
+[
+  {
+    "index": 0,
+    "kode": "AF",
+    "jawaban": "Afganistan",
+    "en": "Afghanistan"
+  },
+  {
+    "index": 1,
+    "kode": "AL",
+    "jawaban": "Albania",
+    "en": "Albania"
+  },
+  {
+    "index": 2,
+    "kode": "DZ",
+    "jawaban": "Aljazair",
+    "en": "Algeria"
+  },
+  {
+    "index": 3,
+    "kode": "AD",
+    "jawaban": "Andorra",
+    "en": "Andorra"
+  },
+  {
+    "index": 4,
+    "kode": "AO",
+    "jawaban": "Angola",
+    "en": "Angola"
+  },
+  {
+    "index": 5,
+    "kode": "AG",
+    "jawaban": "Antigua dan Barbuda",
+    "en": "Antigua & Barbuda"
+  },
+  {
+    "index": 6,
+    "kode": "AR",
+    "jawaban": "Argentina",
+    "en": "Argentina"
+  },
+  {
+    "index": 7,
+    "kode": "AM",
+    "jawaban": "Armenia",
+    "en": "Armenia"
+  },
+  {
+    "index": 8,
+    "kode": "AU",
+    "jawaban": "Australia",
+    "en": "Australia"
+  },
+  {
+    "index": 9,
+    "kode": "AT",
+    "jawaban": "Austria",
+    "en": "Austria"
+  },
+  {
+    "index": 10,
+    "kode": "AZ",
+    "jawaban": "Azerbaijan",
+    "en": "Azerbaijan"
+  },
+  {
+    "index": 11,
+    "kode": "BS",
+    "jawaban": "Bahama",
+    "en": "Bahamas"
+  },
+  {
+    "index": 12,
+    "kode": "BH",
+    "jawaban": "Bahrain",
+    "en": "Bahrain"
+  },
+  {
+    "index": 13,
+    "kode": "BD",
+    "jawaban": "Bangladesh",
+    "en": "Bangladesh"
+  },
+  {
+    "index": 14,
+    "kode": "BB",
+    "jawaban": "Barbados",
+    "en": "Barbados"
+  },
+  {
+    "index": 15,
+    "kode": "BY",
+    "jawaban": "Belarus",
+    "en": "Belarus"
+  },
+  {
+    "index": 16,
+    "kode": "BE",
+    "jawaban": "Belgia",
+    "en": "Belgium"
+  },
+  {
+    "index": 17,
+    "kode": "BZ",
+    "jawaban": "Belize",
+    "en": "Belize"
+  },
+  {
+    "index": 18,
+    "kode": "BJ",
+    "jawaban": "Benin",
+    "en": "Benin"
+  },
+  {
+    "index": 19,
+    "kode": "BT",
+    "jawaban": "Bhutan",
+    "en": "Bhutan"
+  },
+  {
+    "index": 20,
+    "kode": "BO",
+    "jawaban": "Bolivia",
+    "en": "Bolivia"
+  },
+  {
+    "index": 21,
+    "kode": "BA",
+    "jawaban": "Bosnia dan Herzegovina",
+    "en": "Bosnia & Herzegovina"
+  },
+  {
+    "index": 22,
+    "kode": "BW",
+    "jawaban": "Botswana",
+    "en": "Botswana"
+  },
+  {
+    "index": 23,
+    "kode": "BR",
+    "jawaban": "Brasil",
+    "en": "Brazil"
+  },
+  {
+    "index": 24,
+    "kode": "BN",
+    "jawaban": "Brunei",
+    "en": "Brunei"
+  },
+  {
+    "index": 25,
+    "kode": "BG",
+    "jawaban": "Bulgaria",
+    "en": "Bulgaria"
+  },
+  {
+    "index": 26,
+    "kode": "BF",
+    "jawaban": "Burkina Faso",
+    "en": "Burkina Faso"
+  },
+  {
+    "index": 27,
+    "kode": "BI",
+    "jawaban": "Burundi",
+    "en": "Burundi"
+  },
+  {
+    "index": 28,
+    "kode": "CV",
+    "jawaban": "Tanjung Verde",
+    "en": "Cape Verde"
+  },
+  {
+    "index": 29,
+    "kode": "KH",
+    "jawaban": "Kamboja",
+    "en": "Cambodia"
+  },
+  {
+    "index": 30,
+    "kode": "CM",
+    "jawaban": "Kamerun",
+    "en": "Cameroon"
+  },
+  {
+    "index": 31,
+    "kode": "CA",
+    "jawaban": "Kanada",
+    "en": "Canada"
+  },
+  {
+    "index": 32,
+    "kode": "CF",
+    "jawaban": "Republik Afrika Tengah",
+    "en": "Central African Republic"
+  },
+  {
+    "index": 33,
+    "kode": "TD",
+    "jawaban": "Chad",
+    "en": "Chad"
+  },
+  {
+    "index": 34,
+    "kode": "CL",
+    "jawaban": "Cile",
+    "en": "Chile"
+  },
+  {
+    "index": 35,
+    "kode": "CN",
+    "jawaban": "Tiongkok",
+    "en": "China"
+  },
+  {
+    "index": 36,
+    "kode": "CO",
+    "jawaban": "Kolombia",
+    "en": "Colombia"
+  },
+  {
+    "index": 37,
+    "kode": "KM",
+    "jawaban": "Komoro",
+    "en": "Comoros"
+  },
+  {
+    "index": 38,
+    "kode": "CG",
+    "jawaban": "Republik Kongo",
+    "en": "Republic of the Congo"
+  },
+  {
+    "index": 39,
+    "kode": "CD",
+    "jawaban": "Republik Demokratik Kongo",
+    "en": "Democratic Republic of the Congo"
+  },
+  {
+    "index": 40,
+    "kode": "CR",
+    "jawaban": "Kosta Rika",
+    "en": "Costa Rica"
+  },
+  {
+    "index": 41,
+    "kode": "CI",
+    "jawaban": "Pantai Gading",
+    "en": "Côte d’Ivoire"
+  },
+  {
+    "index": 42,
+    "kode": "HR",
+    "jawaban": "Kroasia",
+    "en": "Croatia"
+  },
+  {
+    "index": 43,
+    "kode": "CU",
+    "jawaban": "Kuba",
+    "en": "Cuba"
+  },
+  {
+    "index": 44,
+    "kode": "CY",
+    "jawaban": "Siprus",
+    "en": "Cyprus"
+  },
+  {
+    "index": 45,
+    "kode": "CZ",
+    "jawaban": "Ceko",
+    "en": "Czechia"
+  },
+  {
+    "index": 46,
+    "kode": "DK",
+    "jawaban": "Denmark",
+    "en": "Denmark"
+  },
+  {
+    "index": 47,
+    "kode": "DJ",
+    "jawaban": "Jibuti",
+    "en": "Djibouti"
+  },
+  {
+    "index": 48,
+    "kode": "DM",
+    "jawaban": "Dominika",
+    "en": "Dominica"
+  },
+  {
+    "index": 49,
+    "kode": "DO",
+    "jawaban": "Republik Dominika",
+    "en": "Dominican Republic"
+  },
+  {
+    "index": 50,
+    "kode": "EC",
+    "jawaban": "Ekuador",
+    "en": "Ecuador"
+  },
+  {
+    "index": 51,
+    "kode": "EG",
+    "jawaban": "Mesir",
+    "en": "Egypt"
+  },
+  {
+    "index": 52,
+    "kode": "SV",
+    "jawaban": "El Salvador",
+    "en": "El Salvador"
+  },
+  {
+    "index": 53,
+    "kode": "GQ",
+    "jawaban": "Guinea Ekuatorial",
+    "en": "Equatorial Guinea"
+  },
+  {
+    "index": 54,
+    "kode": "ER",
+    "jawaban": "Eritrea",
+    "en": "Eritrea"
+  },
+  {
+    "index": 55,
+    "kode": "EE",
+    "jawaban": "Estonia",
+    "en": "Estonia"
+  },
+  {
+    "index": 56,
+    "kode": "SZ",
+    "jawaban": "Eswatini",
+    "en": "Eswatini"
+  },
+  {
+    "index": 57,
+    "kode": "ET",
+    "jawaban": "Etiopia",
+    "en": "Ethiopia"
+  },
+  {
+    "index": 58,
+    "kode": "FJ",
+    "jawaban": "Fiji",
+    "en": "Fiji"
+  },
+  {
+    "index": 59,
+    "kode": "FI",
+    "jawaban": "Finlandia",
+    "en": "Finland"
+  },
+  {
+    "index": 60,
+    "kode": "FR",
+    "jawaban": "Prancis",
+    "en": "France"
+  },
+  {
+    "index": 61,
+    "kode": "GA",
+    "jawaban": "Gabon",
+    "en": "Gabon"
+  },
+  {
+    "index": 62,
+    "kode": "GM",
+    "jawaban": "Gambia",
+    "en": "Gambia"
+  },
+  {
+    "index": 63,
+    "kode": "GE",
+    "jawaban": "Georgia",
+    "en": "Georgia"
+  },
+  {
+    "index": 64,
+    "kode": "DE",
+    "jawaban": "Jerman",
+    "en": "Germany"
+  },
+  {
+    "index": 65,
+    "kode": "GH",
+    "jawaban": "Ghana",
+    "en": "Ghana"
+  },
+  {
+    "index": 66,
+    "kode": "GR",
+    "jawaban": "Yunani",
+    "en": "Greece"
+  },
+  {
+    "index": 67,
+    "kode": "GD",
+    "jawaban": "Grenada",
+    "en": "Grenada"
+  },
+  {
+    "index": 68,
+    "kode": "GT",
+    "jawaban": "Guatemala",
+    "en": "Guatemala"
+  },
+  {
+    "index": 69,
+    "kode": "GN",
+    "jawaban": "Guinea",
+    "en": "Guinea"
+  },
+  {
+    "index": 70,
+    "kode": "GW",
+    "jawaban": "Guinea-Bissau",
+    "en": "Guinea-Bissau"
+  },
+  {
+    "index": 71,
+    "kode": "GY",
+    "jawaban": "Guyana",
+    "en": "Guyana"
+  },
+  {
+    "index": 72,
+    "kode": "HT",
+    "jawaban": "Haiti",
+    "en": "Haiti"
+  },
+  {
+    "index": 73,
+    "kode": "HN",
+    "jawaban": "Honduras",
+    "en": "Honduras"
+  },
+  {
+    "index": 74,
+    "kode": "HU",
+    "jawaban": "Hungaria",
+    "en": "Hungary"
+  },
+  {
+    "index": 75,
+    "kode": "IS",
+    "jawaban": "Islandia",
+    "en": "Iceland"
+  },
+  {
+    "index": 76,
+    "kode": "IN",
+    "jawaban": "India",
+    "en": "India"
+  },
+  {
+    "index": 77,
+    "kode": "ID",
+    "jawaban": "Indonesia",
+    "en": "Indonesia"
+  },
+  {
+    "index": 78,
+    "kode": "IR",
+    "jawaban": "Iran",
+    "en": "Iran"
+  },
+  {
+    "index": 79,
+    "kode": "IQ",
+    "jawaban": "Irak",
+    "en": "Iraq"
+  },
+  {
+    "index": 80,
+    "kode": "IE",
+    "jawaban": "Irlandia",
+    "en": "Ireland"
+  },
+  {
+    "index": 81,
+    "kode": "IL",
+    "jawaban": "Israel",
+    "en": "Israel"
+  },
+  {
+    "index": 82,
+    "kode": "IT",
+    "jawaban": "Italia",
+    "en": "Italy"
+  },
+  {
+    "index": 83,
+    "kode": "JM",
+    "jawaban": "Jamaika",
+    "en": "Jamaica"
+  },
+  {
+    "index": 84,
+    "kode": "JP",
+    "jawaban": "Jepang",
+    "en": "Japan"
+  },
+  {
+    "index": 85,
+    "kode": "JO",
+    "jawaban": "Yordania",
+    "en": "Jordan"
+  },
+  {
+    "index": 86,
+    "kode": "KZ",
+    "jawaban": "Kazakhstan",
+    "en": "Kazakhstan"
+  },
+  {
+    "index": 87,
+    "kode": "KE",
+    "jawaban": "Kenya",
+    "en": "Kenya"
+  },
+  {
+    "index": 88,
+    "kode": "KI",
+    "jawaban": "Kiribati",
+    "en": "Kiribati"
+  },
+  {
+    "index": 89,
+    "kode": "KP",
+    "jawaban": "Korea Utara",
+    "en": "North Korea"
+  },
+  {
+    "index": 90,
+    "kode": "KR",
+    "jawaban": "Korea Selatan",
+    "en": "South Korea"
+  },
+  {
+    "index": 91,
+    "kode": "KW",
+    "jawaban": "Kuwait",
+    "en": "Kuwait"
+  },
+  {
+    "index": 92,
+    "kode": "KG",
+    "jawaban": "Kirgizstan",
+    "en": "Kyrgyzstan"
+  },
+  {
+    "index": 93,
+    "kode": "LA",
+    "jawaban": "Laos",
+    "en": "Laos"
+  },
+  {
+    "index": 94,
+    "kode": "LV",
+    "jawaban": "Latvia",
+    "en": "Latvia"
+  },
+  {
+    "index": 95,
+    "kode": "LB",
+    "jawaban": "Lebanon",
+    "en": "Lebanon"
+  },
+  {
+    "index": 96,
+    "kode": "LS",
+    "jawaban": "Lesotho",
+    "en": "Lesotho"
+  },
+  {
+    "index": 97,
+    "kode": "LR",
+    "jawaban": "Liberia",
+    "en": "Liberia"
+  },
+  {
+    "index": 98,
+    "kode": "LY",
+    "jawaban": "Libya",
+    "en": "Libya"
+  },
+  {
+    "index": 99,
+    "kode": "LI",
+    "jawaban": "Liechtenstein",
+    "en": "Liechtenstein"
+  },
+  {
+    "index": 100,
+    "kode": "LT",
+    "jawaban": "Lituania",
+    "en": "Lithuania"
+  },
+  {
+    "index": 101,
+    "kode": "LU",
+    "jawaban": "Luksemburg",
+    "en": "Luxembourg"
+  },
+  {
+    "index": 102,
+    "kode": "MG",
+    "jawaban": "Madagaskar",
+    "en": "Madagascar"
+  },
+  {
+    "index": 103,
+    "kode": "MW",
+    "jawaban": "Malawi",
+    "en": "Malawi"
+  },
+  {
+    "index": 104,
+    "kode": "MY",
+    "jawaban": "Malaysia",
+    "en": "Malaysia"
+  },
+  {
+    "index": 105,
+    "kode": "MV",
+    "jawaban": "Maladewa",
+    "en": "Maldives"
+  },
+  {
+    "index": 106,
+    "kode": "ML",
+    "jawaban": "Mali",
+    "en": "Mali"
+  },
+  {
+    "index": 107,
+    "kode": "MT",
+    "jawaban": "Malta",
+    "en": "Malta"
+  },
+  {
+    "index": 108,
+    "kode": "MH",
+    "jawaban": "Kepulauan Marshall",
+    "en": "Marshall Islands"
+  },
+  {
+    "index": 109,
+    "kode": "MR",
+    "jawaban": "Mauritania",
+    "en": "Mauritania"
+  },
+  {
+    "index": 110,
+    "kode": "MU",
+    "jawaban": "Mauritius",
+    "en": "Mauritius"
+  },
+  {
+    "index": 111,
+    "kode": "MX",
+    "jawaban": "Meksiko",
+    "en": "Mexico"
+  },
+  {
+    "index": 112,
+    "kode": "FM",
+    "jawaban": "Mikronesia",
+    "en": "Micronesia"
+  },
+  {
+    "index": 113,
+    "kode": "MD",
+    "jawaban": "Moldova",
+    "en": "Moldova"
+  },
+  {
+    "index": 114,
+    "kode": "MC",
+    "jawaban": "Monako",
+    "en": "Monaco"
+  },
+  {
+    "index": 115,
+    "kode": "MN",
+    "jawaban": "Mongolia",
+    "en": "Mongolia"
+  },
+  {
+    "index": 116,
+    "kode": "ME",
+    "jawaban": "Montenegro",
+    "en": "Montenegro"
+  },
+  {
+    "index": 117,
+    "kode": "MA",
+    "jawaban": "Maroko",
+    "en": "Morocco"
+  },
+  {
+    "index": 118,
+    "kode": "MZ",
+    "jawaban": "Mozambik",
+    "en": "Mozambique"
+  },
+  {
+    "index": 119,
+    "kode": "MM",
+    "jawaban": "Myanmar",
+    "en": "Myanmar"
+  },
+  {
+    "index": 120,
+    "kode": "NA",
+    "jawaban": "Namibia",
+    "en": "Namibia"
+  },
+  {
+    "index": 121,
+    "kode": "NR",
+    "jawaban": "Nauru",
+    "en": "Nauru"
+  },
+  {
+    "index": 122,
+    "kode": "NP",
+    "jawaban": "Nepal",
+    "en": "Nepal"
+  },
+  {
+    "index": 123,
+    "kode": "NL",
+    "jawaban": "Belanda",
+    "en": "Netherlands"
+  },
+  {
+    "index": 124,
+    "kode": "NZ",
+    "jawaban": "Selandia Baru",
+    "en": "New Zealand"
+  },
+  {
+    "index": 125,
+    "kode": "NI",
+    "jawaban": "Nikaragua",
+    "en": "Nicaragua"
+  },
+  {
+    "index": 126,
+    "kode": "NE",
+    "jawaban": "Niger",
+    "en": "Niger"
+  },
+  {
+    "index": 127,
+    "kode": "NG",
+    "jawaban": "Nigeria",
+    "en": "Nigeria"
+  },
+  {
+    "index": 128,
+    "kode": "MK",
+    "jawaban": "Makedonia Utara",
+    "en": "North Macedonia"
+  },
+  {
+    "index": 129,
+    "kode": "NO",
+    "jawaban": "Norwegia",
+    "en": "Norway"
+  },
+  {
+    "index": 130,
+    "kode": "OM",
+    "jawaban": "Oman",
+    "en": "Oman"
+  },
+  {
+    "index": 131,
+    "kode": "PK",
+    "jawaban": "Pakistan",
+    "en": "Pakistan"
+  },
+  {
+    "index": 132,
+    "kode": "PW",
+    "jawaban": "Palau",
+    "en": "Palau"
+  },
+  {
+    "index": 133,
+    "kode": "PA",
+    "jawaban": "Panama",
+    "en": "Panama"
+  },
+  {
+    "index": 134,
+    "kode": "PG",
+    "jawaban": "Papua Nugini",
+    "en": "Papua New Guinea"
+  },
+  {
+    "index": 135,
+    "kode": "PY",
+    "jawaban": "Paraguay",
+    "en": "Paraguay"
+  },
+  {
+    "index": 136,
+    "kode": "PE",
+    "jawaban": "Peru",
+    "en": "Peru"
+  },
+  {
+    "index": 137,
+    "kode": "PH",
+    "jawaban": "Filipina",
+    "en": "Philippines"
+  },
+  {
+    "index": 138,
+    "kode": "PL",
+    "jawaban": "Polandia",
+    "en": "Poland"
+  },
+  {
+    "index": 139,
+    "kode": "PT",
+    "jawaban": "Portugal",
+    "en": "Portugal"
+  },
+  {
+    "index": 140,
+    "kode": "QA",
+    "jawaban": "Qatar",
+    "en": "Qatar"
+  },
+  {
+    "index": 141,
+    "kode": "RO",
+    "jawaban": "Rumania",
+    "en": "Romania"
+  },
+  {
+    "index": 142,
+    "kode": "RU",
+    "jawaban": "Rusia",
+    "en": "Russia"
+  },
+  {
+    "index": 143,
+    "kode": "RW",
+    "jawaban": "Rwanda",
+    "en": "Rwanda"
+  },
+  {
+    "index": 144,
+    "kode": "KN",
+    "jawaban": "Saint Kitts dan Nevis",
+    "en": "St. Kitts & Nevis"
+  },
+  {
+    "index": 145,
+    "kode": "LC",
+    "jawaban": "Saint Lucia",
+    "en": "St. Lucia"
+  },
+  {
+    "index": 146,
+    "kode": "VC",
+    "jawaban": "Saint Vincent dan Grenadine",
+    "en": "St. Vincent & Grenadines"
+  },
+  {
+    "index": 147,
+    "kode": "WS",
+    "jawaban": "Samoa",
+    "en": "Samoa"
+  },
+  {
+    "index": 148,
+    "kode": "SM",
+    "jawaban": "San Marino",
+    "en": "San Marino"
+  },
+  {
+    "index": 149,
+    "kode": "ST",
+    "jawaban": "Sao Tome dan Principe",
+    "en": "São Tomé & Príncipe"
+  },
+  {
+    "index": 150,
+    "kode": "SA",
+    "jawaban": "Arab Saudi",
+    "en": "Saudi Arabia"
+  },
+  {
+    "index": 151,
+    "kode": "SN",
+    "jawaban": "Senegal",
+    "en": "Senegal"
+  },
+  {
+    "index": 152,
+    "kode": "RS",
+    "jawaban": "Serbia",
+    "en": "Serbia"
+  },
+  {
+    "index": 153,
+    "kode": "SC",
+    "jawaban": "Seychelles",
+    "en": "Seychelles"
+  },
+  {
+    "index": 154,
+    "kode": "SL",
+    "jawaban": "Sierra Leone",
+    "en": "Sierra Leone"
+  },
+  {
+    "index": 155,
+    "kode": "SG",
+    "jawaban": "Singapura",
+    "en": "Singapore"
+  },
+  {
+    "index": 156,
+    "kode": "SK",
+    "jawaban": "Slovakia",
+    "en": "Slovakia"
+  },
+  {
+    "index": 157,
+    "kode": "SI",
+    "jawaban": "Slovenia",
+    "en": "Slovenia"
+  },
+  {
+    "index": 158,
+    "kode": "SB",
+    "jawaban": "Kepulauan Solomon",
+    "en": "Solomon Islands"
+  },
+  {
+    "index": 159,
+    "kode": "SO",
+    "jawaban": "Somalia",
+    "en": "Somalia"
+  },
+  {
+    "index": 160,
+    "kode": "ZA",
+    "jawaban": "Afrika Selatan",
+    "en": "South Africa"
+  },
+  {
+    "index": 161,
+    "kode": "SS",
+    "jawaban": "Sudan Selatan",
+    "en": "South Sudan"
+  },
+  {
+    "index": 162,
+    "kode": "ES",
+    "jawaban": "Spanyol",
+    "en": "Spain"
+  },
+  {
+    "index": 163,
+    "kode": "LK",
+    "jawaban": "Sri Lanka",
+    "en": "Sri Lanka"
+  },
+  {
+    "index": 164,
+    "kode": "SD",
+    "jawaban": "Sudan",
+    "en": "Sudan"
+  },
+  {
+    "index": 165,
+    "kode": "SR",
+    "jawaban": "Suriname",
+    "en": "Suriname"
+  },
+  {
+    "index": 166,
+    "kode": "SE",
+    "jawaban": "Swedia",
+    "en": "Sweden"
+  },
+  {
+    "index": 167,
+    "kode": "CH",
+    "jawaban": "Swiss",
+    "en": "Switzerland"
+  },
+  {
+    "index": 168,
+    "kode": "SY",
+    "jawaban": "Suriah",
+    "en": "Syria"
+  },
+  {
+    "index": 169,
+    "kode": "TJ",
+    "jawaban": "Tajikistan",
+    "en": "Tajikistan"
+  },
+  {
+    "index": 170,
+    "kode": "TZ",
+    "jawaban": "Tanzania",
+    "en": "Tanzania"
+  },
+  {
+    "index": 171,
+    "kode": "TH",
+    "jawaban": "Thailand",
+    "en": "Thailand"
+  },
+  {
+    "index": 172,
+    "kode": "TL",
+    "jawaban": "Timor Leste",
+    "en": "Timor-Leste"
+  },
+  {
+    "index": 173,
+    "kode": "TG",
+    "jawaban": "Togo",
+    "en": "Togo"
+  },
+  {
+    "index": 174,
+    "kode": "TO",
+    "jawaban": "Tonga",
+    "en": "Tonga"
+  },
+  {
+    "index": 175,
+    "kode": "TT",
+    "jawaban": "Trinidad dan Tobago",
+    "en": "Trinidad & Tobago"
+  },
+  {
+    "index": 176,
+    "kode": "TN",
+    "jawaban": "Tunisia",
+    "en": "Tunisia"
+  },
+  {
+    "index": 177,
+    "kode": "TR",
+    "jawaban": "Turki",
+    "en": "Türkiye"
+  },
+  {
+    "index": 178,
+    "kode": "TM",
+    "jawaban": "Turkmenistan",
+    "en": "Turkmenistan"
+  },
+  {
+    "index": 179,
+    "kode": "TV",
+    "jawaban": "Tuvalu",
+    "en": "Tuvalu"
+  },
+  {
+    "index": 180,
+    "kode": "UG",
+    "jawaban": "Uganda",
+    "en": "Uganda"
+  },
+  {
+    "index": 181,
+    "kode": "UA",
+    "jawaban": "Ukraina",
+    "en": "Ukraine"
+  },
+  {
+    "index": 182,
+    "kode": "AE",
+    "jawaban": "Uni Emirat Arab",
+    "en": "United Arab Emirates"
+  },
+  {
+    "index": 183,
+    "kode": "GB",
+    "jawaban": "Inggris Raya",
+    "en": "United Kingdom"
+  },
+  {
+    "index": 184,
+    "kode": "US",
+    "jawaban": "Amerika Serikat",
+    "en": "United States"
+  },
+  {
+    "index": 185,
+    "kode": "UY",
+    "jawaban": "Uruguay",
+    "en": "Uruguay"
+  },
+  {
+    "index": 186,
+    "kode": "UZ",
+    "jawaban": "Uzbekistan",
+    "en": "Uzbekistan"
+  },
+  {
+    "index": 187,
+    "kode": "VU",
+    "jawaban": "Vanuatu",
+    "en": "Vanuatu"
+  },
+  {
+    "index": 188,
+    "kode": "VE",
+    "jawaban": "Venezuela",
+    "en": "Venezuela"
+  },
+  {
+    "index": 189,
+    "kode": "VN",
+    "jawaban": "Vietnam",
+    "en": "Vietnam"
+  },
+  {
+    "index": 190,
+    "kode": "YE",
+    "jawaban": "Yaman",
+    "en": "Yemen"
+  },
+  {
+    "index": 191,
+    "kode": "ZM",
+    "jawaban": "Zambia",
+    "en": "Zambia"
+  },
+  {
+    "index": 192,
+    "kode": "ZW",
+    "jawaban": "Zimbabwe",
+    "en": "Zimbabwe"
+  },
+  {
+    "index": 193,
+    "kode": "VA",
+    "jawaban": "Vatikan",
+    "en": "Vatican City"
+  },
+  {
+    "index": 194,
+    "kode": "PS",
+    "jawaban": "Palestina",
+    "en": "Palestine"
+  },
+  {
+    "index": 195,
+    "kode": "TW",
+    "jawaban": "Taiwan",
+    "en": "Taiwan"
+  },
+  {
+    "index": 196,
+    "kode": "XK",
+    "jawaban": "Kosovo",
+    "en": "Kosovo"
+  }
+]
